@@ -6,6 +6,14 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-16
+
+Automated dependency release; no code changes.
+
+### Changed
+
+- deps: bump github.com/modelcontextprotocol/go-sdk from 1.9.0 to 1.9.1 in the go-minor-patch group (#19)
+
 ## [0.1.5] - 2026-12-10
 
 Automated dependency release; no code changes.
@@ -104,7 +112,8 @@ Security rebuild; no code, dependency or behavior changes.
 - A Dependabot config opening weekly update PRs for Go modules, the Docker base
   image, and GitHub Actions, with low-risk updates auto-merged once CI passes.
 
-[unreleased]: https://github.com/mitchallen/mcp-hello-go-server/compare/v0.1.5...HEAD
+[unreleased]: https://github.com/mitchallen/mcp-hello-go-server/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/mitchallen/mcp-hello-go-server/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/mitchallen/mcp-hello-go-server/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/mitchallen/mcp-hello-go-server/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/mitchallen/mcp-hello-go-server/compare/v0.1.2...v0.1.3
